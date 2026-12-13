@@ -1,0 +1,11 @@
+{
+  "project": "mattpocock-skills-atlas",
+  "sources": [
+    "README.md",
+    "GLOSSARY.md",
+    "SCOPE.md",
+    "CONTRIBUTING.md",
+    ".agents/invocation.md"
+  ],
+  "sample_query": "skill invocation"
+}
